@@ -32,7 +32,6 @@ public class IntLLStack
 
     Node tmp = top;
     top = top.next;
-    tmp.next = null;
     return tmp.num;
   }
   
