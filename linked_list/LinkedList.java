@@ -1,11 +1,11 @@
 package linked_list;
 
-public class LinkedList {
+public class LinkedList<T> {
   private class Node {
-    int num;
+    T num;
     Node next;
 
-    public Node(int num) {
+    public Node(T num) {
       this.num = num;
     }
   }
@@ -16,7 +16,7 @@ public class LinkedList {
     head = null;
   }
 
-  public void insertBack(int num) {
+  public void insertBack(T num) {
     Node newNode = new Node(num);
     if (head == null) {
       head = newNode;
@@ -29,13 +29,13 @@ public class LinkedList {
     }
   }
 
-  public void insertFront(int num) {
+  public void insertFront(T num) {
     Node newNode = new Node(num);
     newNode.next = head;
     head = newNode;
   }
 
-  public void insertAfterNum(int num, int newNum) {
+  public void insertAfterNum(T num, T newNum) {
     Node cursor = head;
     while (cursor != null) {
       if (cursor.num == num) {
